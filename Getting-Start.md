@@ -23,27 +23,27 @@ or eddit your composer.json file.
 
 ## Overview
 
-* Installation
-* Router configuration
- 	* Recommended Structure
- 	* Router Instance
-* Http verbs
-	* GET
-	* POST
-	* PUT
-	* PATCH
-	* DELETE
-	* Group Router
-* Controller
-	* Controllers Namespace
-	* Controller Using
-* Middleware
-	 * Middleware Interface
-	* Middleware Namespace
-	* Middleware Using
-* Request Object
-* Response Object
-* Router Dispatcher
+* [Installation](#installation)
+* [Router configuration](#router-configuration)
+ 	* [Recommended Structure](#recommended-structure)
+ 	* [Router Instance](#router-instance)
+* [Http verbs](#http-verbs)
+	* [GET](#get)
+	* [POST](#post)
+	* [PUT](#put)
+	* [PATCH](#patch)
+	* [DELETE](#delete)
+	* [Group Router](#group-router)
+* [Controller](#controller)
+	* [Controllers Namespace](#controller-namespace)
+	* [Controller Using](#controller-using)
+* [Middleware](#middlewares)
+	 * [Middleware Interface](#middleware-interface)
+	* [Middleware Namespace](#middleware-namespace)
+	* [Middleware Using](#middleware-using)
+* [Request Object](#request-object)
+* [Response Object](#response-object)
+* [Router Dispatcher](#router-dispatcher)
 
 ## Router Configuration
 
@@ -385,3 +385,14 @@ function example(Request $request): Response
 }
 ```
 
+## Router Dispatcher
+
+The methods get, post, patch, delete its just use to set the chain of responsability of router.
+To effective use the router you need call the dispacher method.
+
+```php
+/**
+* Dispatch to router work call the expected handle.
+*/
+$router->dispach();
+```

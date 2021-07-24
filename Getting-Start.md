@@ -1,4 +1,3 @@
-# Getting Start
 
 Its pretty simple to use this library. You have many options to create a router, but we have a recomended pattern. However feel free to do your own way.
 
